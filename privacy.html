@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>InspectAI Building Inspection: Privacy Policy</h1>
-  <div class="updated">Last updated: 5 October 2026</div>
+  <div class="updated">Last updated: 16 December 2026</div>
 
   <p>
     InspectAI Building Inspection ("the app") is provided by <strong>Akai Renga Pty Ltd</strong>
@@ -29,8 +29,11 @@
   <h2>1. What the app collects</h2>
   <ul>
     <li><strong>Account details.</strong> Your name and email address, used to sign in. Your password is held by our sign-in provider in hashed form. We cannot read it.</li>
-    <li><strong>Inspection photos.</strong> The photos you select from your photo library for an inspection. The app only sees the photos you choose.</li>
-    <li><strong>Inspection details you enter.</strong> The property address, property and inspection type, and the client's name and email if you add them.</li>
+    <li><strong>Your profile.</strong> Your company name, licence number and report logo, if you add them, so they can be printed on your reports.</li>
+    <li><strong>Inspection photos.</strong> The photos you select from your photo library for an inspection, and the photos you take with the app's camera. The app only sees the photos you choose or take. Photos taken with the app's camera are also saved to an "InspectAI" album in your phone's Photos, as a backup; you can turn this off on the Profile tab.</li>
+    <li><strong>Inspection details you enter.</strong> The property address, property and inspection type, and the client's and agent's names and contact details if you add them.</li>
+    <li><strong>Booked jobs from ServiceM8.</strong> If your email matches a staff member in the ServiceM8 account we are connected to, you can fill in a new inspection from a job booked to you. The app then receives the job's address, booking time, and the client's and agent's names and contact details.</li>
+    <li><strong>Rental and asbestos reports.</strong> The rooms, items, alarms or materials you record, your comments and photos, and the names and contact details of the landlord, agent, tenants or client if you add them.</li>
     <li><strong>Location.</strong> Your device's location, only at the moment you tap "Use my current location" to fill in the property address. The app does not record location at any other time.</li>
     <li><strong>Findings and reports.</strong> The defects the AI identifies, your edits and decisions on them, and the reports you produce.</li>
   </ul>
@@ -46,10 +49,11 @@
   <p>We do not use your information for marketing and we do not sell it.</p>
 
   <h2>3. Who the information is shared with</h2>
-  <p>The app relies on 2 service providers to work:</p>
+  <p>The app relies on these service providers to work:</p>
   <ul>
-    <li><strong>Anthropic, PBC (United States).</strong> Inspection photos and the property type are sent to Anthropic's Claude service for analysis. Your name, email and the client's details are not sent. Anthropic states that it does not use data sent through its commercial API to train its models. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a>.</li>
+    <li><strong>Anthropic, PBC (United States).</strong> Inspection photos and the property type (and, for an asbestos report, the photos and the description of the material) are sent to Anthropic's Claude service for analysis, but only after you turn on AI analysis in the app. Your name, email and the client's, agent's and tenants' details are not sent. Anthropic states that it does not use data sent through its commercial API to train its models. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a>.</li>
     <li><strong>Supabase (data stored in Sydney, Australia).</strong> Your account, inspection details, findings and photos are stored in our Supabase project. See <a href="https://supabase.com/privacy">Supabase's Privacy Policy</a>.</li>
+    <li><strong>Cloudflare and ServiceM8.</strong> Only when you load booked jobs: the app sends your sign-in to our small script on Cloudflare, which checks it and reads the jobs booked to you from ServiceM8. Nothing in ServiceM8 is changed. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</li>
   </ul>
   <p>
     Because Anthropic processes photos in the United States, inspection photos are disclosed
@@ -82,7 +86,9 @@
   <h2>6. Security</h2>
   <p>
     Information is sent over encrypted connections (HTTPS). Each user can only read their own
-    inspections. No method of transmission or storage is completely secure, and we cannot
+    inspections. So that reports can show them, stored photos are kept at long, random web
+    addresses that cannot be guessed; anyone who is given one of these addresses (for example in a
+    report) can open that photo. No method of transmission or storage is completely secure, and we cannot
     guarantee that a breach will never occur. If one affects you, we will tell you as the law
     requires.
   </p>
